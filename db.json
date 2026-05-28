@@ -1,0 +1,342 @@
+{
+  "profile": {
+    "name": "Lucas Ferreira de Souza",
+    "matricula": "202310459",
+    "email": "lucas.souza@universidade.edu.br",
+    "phone": "(11) 98765-4321",
+    "course": "Engenharia de Software",
+    "semester": 5,
+    "ira": 8.92,
+    "idiomas": ["Inglês B2", "Espanhol A2"],
+    "theme": "light",
+    "language": "pt"
+  },
+  "editais": [
+    {
+      "id": "tum-munich",
+      "university": "Technical University of Munich",
+      "country": "Alemanha",
+      "flag": "🇩🇪",
+      "continent": "Europa",
+      "deadline": "15 Jul 2026",
+      "vagas": 4,
+      "bolsa": true,
+      "bolsaValor": "€ 850 / mês + isenção de taxas",
+      "idiomaExigido": "Inglês B2 / Alemão A2",
+      "imagem": "https://images.unsplash.com/photo-1595113316349-9fa4ee24f880?auto=format&fit=crop&q=80&w=600",
+      "desc": "Oportunidade para estudantes de tecnologia e engenharia em uma das melhores universidades técnicas do mundo. Viva em Munique e colabore em projetos globais inovadores.",
+      "requisitos": [
+        "Ter concluído pelo menos 40% do curso de graduação",
+        "IRA (Média Global) mínima de 8.0",
+        "Certificado de proﬁciência comprovando nível de inglês B2",
+        "Plano de estudos aprovado pelo coordenador"
+      ],
+      "beneficios": [
+        "Bolsa mensal de auxílio moradia e alimentação (€ 850/mês)",
+        "Isenção total de mensalidades na universidade alemã",
+        "Curso intensivo de alemão gratuito pré-semestre de 1 mês",
+        "Acesso livre a toda infraestrutura de pesquisa e bibliotecas"
+      ],
+      "documentosExigidos": [
+        "Histórico acadêmico oficial com carimbo",
+        "Certificado de proficiência em língua estrangeira",
+        "Plano de estudos assinado",
+        "Carta de motivação (em inglês)"
+      ],
+      "timeline": [
+        { "title": "Submissão de Candidatura", "date": "Ate 15/07/2026" },
+        { "title": "Pré-seleção DRI", "date": "25/07/2026" },
+        { "title": "Entrevistas Técnicas", "date": "01 a 05/08/2026" },
+        { "title": "Divulgação dos Resultados", "date": "15/08/2026" }
+      ]
+    },
+    {
+      "id": "univ-porto",
+      "university": "Universidade do Porto",
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "continent": "Europa",
+      "deadline": "20 Jul 2026",
+      "vagas": 6,
+      "bolsa": false,
+      "idiomaExigido": "Português",
+      "imagem": "https://images.unsplash.com/photo-1555992336-03a23c7b20eb?auto=format&fit=crop&q=80&w=600",
+      "desc": "Mobilidade em ambiente histórico acadêmico em Portugal. Excelente compatibilidade curricular para todos os cursos brasileiros sem barreiras linguísticas.",
+      "requisitos": [
+        "Semestre mínimo requerido: 3º semestre",
+        "IRA superior a 7.5",
+        "Aprovação prévia do plano de equivalência de matérias"
+      ],
+      "beneficios": [
+        "Intercâmbio simplificado sem taxas de inscrição",
+        "Compatibilidade integral com créditos do Brasil",
+        "Integração na comunidade europeia de estudantes (ERASMUS+ local)"
+      ],
+      "documentosExigidos": [
+        "Histórico Escolar Atualizado",
+        "Passaporte Válido",
+        "Carta de Apresentação"
+      ],
+      "timeline": [
+        { "title": "Submissão", "date": "Até 20/07/2026" },
+        { "title": "Análise de Históricos", "date": "30/07/2026" },
+        { "title": "Resultado Preliminar", "date": "08/08/2026" }
+      ]
+    },
+    {
+      "id": "sorbonne",
+      "university": "Sorbonne Université",
+      "country": "França",
+      "flag": "🇫🇷",
+      "continent": "Europa",
+      "deadline": "10 Jun 2026",
+      "vagas": 2,
+      "bolsa": true,
+      "bolsaValor": "€ 900 / mês",
+      "idiomaExigido": "Francês B1 / Inglês B2",
+      "imagem": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=600",
+      "desc": "Estude na renomada Universidade da Sorbonne, no coração de Paris. Programas de excelência em Ciências Biológicas, Filosofia e Engenharia Civil.",
+      "requisitos": [
+        "Estar matriculado a partir do 4º semestre",
+        "Idioma francês ou inglês comprovado",
+        "Carta de recomendação acadêmica"
+      ],
+      "beneficios": [
+        "Ajuda de custo governamental moradia (CAF)",
+        "Bolsa institucional Sorbonne Alliance (€ 900/mês)",
+        "Refeições subsidiadas nos restaurantes universitários"
+      ],
+      "documentosExigidos": [
+        "Copia do histórico autenticado DRI",
+        "Curriculum Vitae em Francês",
+        "Duas cartas de recomendação acadêmica"
+      ],
+      "timeline": [
+        { "title": "Fechamento de Envio", "date": "10/06/2026" },
+        { "title": "Análise Acadêmica", "date": "18/06/2026" },
+        { "title": "Divulgação dos Aprovados", "date": "30/06/2026" }
+      ]
+    },
+    {
+      "id": "sydney-uni",
+      "university": "University of Sydney",
+      "country": "Austrália",
+      "flag": "🇦🇺",
+      "continent": "Oceania",
+      "deadline": "05 Ago 2026",
+      "vagas": 3,
+      "bolsa": true,
+      "bolsaValor": "AUD$ 1.500 auxílio viagem único",
+      "idiomaExigido": "Inglês IELTS 6.5 ou TOEFL iBT 85",
+      "imagem": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600",
+      "desc": "Consistente entre as 50 melhores universidades do globo. Viva a experiência incrível de estudar e morar em Sydney, em um campus de arquitetura neo-gótica esplêndida.",
+      "requisitos": [
+        "Exame oficial IELTS ou TOEFL válido",
+        "Média aritmética (IRA) mínima de 8.5",
+        "Disponibilidade para cursar pelo menos 3 disciplinas"
+      ],
+      "beneficios": [
+        "Ajuda de custo viagem AUD$ 1.500",
+        "Descontos exclusivos em moradias internas parceiras",
+        "Suporte a imigração estudantil e carona em aeroporto"
+      ],
+      "documentosExigidos": [
+        "Score report oficial IELTS/TOEFL",
+        "Histórico Escolar em Inglês Traduzido",
+        "Carta de Próprio Punho declarando propósitos"
+      ],
+      "timeline": [
+        { "title": "Inscrições Finais", "date": "05/08/2026" },
+        { "title": "Resultado das Vagas", "date": "25/08/2026" }
+      ]
+    },
+    {
+      "id": "kyonggi",
+      "university": "Kyonggi University",
+      "country": "Coreia do Sul",
+      "flag": "🇰🇷",
+      "continent": "Ásia",
+      "deadline": "30 Jun 2026",
+      "vagas": 5,
+      "bolsa": true,
+      "bolsaValor": "Isenção de Moradia Estudantil + KRW 500.000 / mês",
+      "idiomaExigido": "Inglês B2 / Coreano Básico",
+      "imagem": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&q=80&w=600",
+      "desc": "Imersão cultural fantástica na Coreia do Sul. Kyonggi oferece um centro de tecnologia extraordinário no distrito de Suwon, focado em ciências biomédicas e gestão de jogos.",
+      "requisitos": [
+        "Média de nota ponderada DRI superior a 7.0",
+        "Inglês B2 ou superior",
+        "Formulário específico do Ministério Coreano"
+      ],
+      "beneficios": [
+        "Quarto duplo garantido na residência oficial GRATUITO",
+        "Ajuda mensal de KRW 500.000 para alimentação",
+        "Aulas extras de língua e costura histórica coreana"
+      ],
+      "documentosExigidos": [
+        "Formulário Kyonggi assinado com foto",
+        "Atestado de matrícula e exames médicos (Tuberculose)",
+        "Extrato bancário comprovando fundos complementares"
+      ],
+      "timeline": [
+        { "title": "Prazo Limite", "date": "30/06/2026" },
+        { "title": "Avaliação Internacional", "date": "10/07/2026" }
+      ]
+    },
+    {
+      "id": "stanford-univ",
+      "university": "Stanford University (Alliance)",
+      "country": "Estados Unidos",
+      "flag": "🇺🇸",
+      "continent": "América do Norte",
+      "deadline": "10 Jul 2026",
+      "vagas": 1,
+      "bolsa": true,
+      "bolsaValor": "US$ 2.000 / mês + passagens aéreas",
+      "idiomaExigido": "Inglês C1 Avançado Exclusivo",
+      "imagem": "https://images.unsplash.com/photo-1508824623134-bf7bfbe48990?auto=format&fit=crop&q=80&w=600",
+      "desc": "O mais seletivo programa DRI, em parceria com o consórcio do Vale do Silício. Foco extremo em Computação, Inteligência Artificial e Biotecnologia.",
+      "requisitos": [
+        "Semestre recomendado: do 5º ao 8º semestre",
+        "IRA superior a 9.5",
+        "Passaporte já emitido com visto de estudante válido",
+        "Histórico comprovado de liderança ou iniciação científica"
+      ],
+      "beneficios": [
+        "Auxílio de US$ 2.000 mensais",
+        "Reserva aérea ida e volta em classe executiva incluída",
+        "Mentor exclusivo no departamento correspondente em Stanford"
+      ],
+      "documentosExigidos": [
+        "Declaração de Proficiência C1 (TOEFL 110+)",
+        "Portfólio ou Artigo publicado oficial",
+        "Três cartas de professores doutores brasileiros"
+      ],
+      "timeline": [
+        { "title": "Data Limite Inscrições", "date": "10/07/2026" },
+        { "title": "Julgamento Colegiado", "date": "21/07/2026" },
+        { "title": "Entrevistas por Videoconferência", "date": "28/07/2026" }
+      ]
+    }
+  ],
+  "documentos": [
+    {
+      "id": "doc-historico",
+      "title": "Histórico Escolar Acadêmico",
+      "status": "approved",
+      "date": "10/05/2026",
+      "fileName": "historico_oficial_lucas_2023.pdf",
+      "fileSize": "1.4 MB"
+    },
+    {
+      "id": "doc-passaporte",
+      "title": "Cópia do Passaporte (Válido)",
+      "status": "submitted",
+      "date": "12/05/2026",
+      "fileName": "passaporte_lucas_souza.pdf",
+      "fileSize": "3.2 MB"
+    },
+    {
+      "id": "doc-carta",
+      "title": "Carta de Motivação Acadêmica",
+      "status": "rejected",
+      "date": "14/05/2026",
+      "reason": "Falta assinatura oficial ou certificado digital - por favor, envie o documento assinado à caneta azul ou com assinatura GOV.BR.",
+      "fileName": "carta_motivacao_munich_v1.pdf",
+      "fileSize": "950 KB"
+    },
+    {
+      "id": "doc-idioma",
+      "title": "Certificado de Proficiência em Idiomas",
+      "status": "pending"
+    },
+    {
+      "id": "doc-recomendacao",
+      "title": "Carta de Recomendação de Docente",
+      "status": "pending"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "type": "alert",
+      "title": "Carta de Motivação Recusada",
+      "message": "Sua Carta de Motivação para Munique foi recusada pela DRI devido à falta de assinatura digital. Atualize o arquivo.",
+      "time": "Há 1 dia",
+      "read": false,
+      "category": "documento"
+    },
+    {
+      "id": "notif-2",
+      "type": "success",
+      "title": "Histórico Escolar Aprovado",
+      "message": "Seu Histórico Escolar Oficial foi analisado e devidamente validado pela equipe técnica do DRI.",
+      "time": "Há 3 dias",
+      "read": false,
+      "category": "documento"
+    },
+    {
+      "id": "notif-3",
+      "type": "info",
+      "title": "Novo Edital Aberto: Sorbonne Paris",
+      "message": "As candidaturas para o ciclo Sorbonne Alliance 2026.2 foram formalmente liberadas. Confira as vagas.",
+      "time": "Há 1 semana",
+      "read": true,
+      "category": "edital"
+    },
+    {
+      "id": "notif-4",
+      "type": "mail",
+      "title": "Agendamento de Dúvidas via Chat",
+      "message": "Agora você pode acionar a equipe DRI para chat em tempo real de segunda a sexta, das 9h às 17h.",
+      "time": "Há 2 semanas",
+      "read": true,
+      "category": "suporte"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "ticket-1",
+      "subject": "Problema no envio do certificado de idiomas",
+      "status": "open",
+      "date": "24/05/2026",
+      "messages": [
+        { "id": "m1", "sender": "student", "text": "Olá, estou tentando subir meu PDF do TOEFL de 4.8MB mas o sistema acusa erro de conexão.", "time": "10:15 AM" },
+        { "id": "m2", "sender": "agent", "text": "Olá Lucas! Reduzimos a restrição de rede temporariamente. Tente recriar o PDF ou otimizar as imagens para caber no limite de 5MB. Se o erro persistir, você pode nos mandar por aqui.", "time": "11:30 AM" }
+      ]
+    },
+    {
+      "id": "ticket-2",
+      "subject": "Dúvidas sobre equivalência de disciplinas em Munique",
+      "status": "closed",
+      "date": "15/05/2026",
+      "messages": [
+        { "id": "m3", "sender": "student", "text": "Eu preciso aprovar o plano de estudo de Munique antes de enviar a candidatura principal?", "time": "02:00 PM" },
+        { "id": "m4", "sender": "agent", "text": "Sim, Lucas. O coordenador do seu curso (Software) precisa formalizar o parecer. Baixe o formulário no nosso repositório de manuais na página de Suporte e colete a assinatura digital dele.", "time": "04:15 PM" },
+        { "id": "m5", "sender": "student", "text": "Entendi, já falou com ele e está tudo de acordo. Muito obrigado!", "time": "04:30 PM" }
+      ]
+    }
+  ],
+  "inscricao": {
+    "step": 1,
+    "personalData": {
+      "fullName": "Lucas Ferreira de Souza",
+      "email": "lucas.souza@universidade.edu.br",
+      "phone": "(11) 98765-4321",
+      "cpf": "123.456.789-00"
+    },
+    "academicData": {
+      "course": "Engenharia de Software",
+      "semester": 5,
+      "ira": 8.92,
+      "idiomas": ["Inglês B2", "Espanhol A2"]
+    },
+    "destinationData": {
+      "universityId": "tum-munich",
+      "semesterInicio": "2026.2",
+      "modalidade": "Bolsa de Mérito Acadêmico"
+    },
+    "motivation": "Estudar na TUM sempre foi meu maior objetivo acadêmico. Desejo me aprofundar em Engenharia de Requisitos Moleculares e Sistemas Computacionais Heterogêneos de Alto Desempenho. Acredito que essa oportunidade impulsionará minha carreira em pesquisa.",
+    "submitted": false
+  }
+}

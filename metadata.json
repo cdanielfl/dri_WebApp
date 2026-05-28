@@ -1,0 +1,8 @@
+{
+  "name": "DRI Intercâmbio",
+  "description": "Plataforma de gerenciamento de inscrições de intercâmbio universitário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
